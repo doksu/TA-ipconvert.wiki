@@ -25,15 +25,19 @@ Splunk's built-in eval command can be used to perform IP address format conversi
 
 ##### About this release
 
-Version 0.1.x of TA-ipconvert is compatible with:
+Version 0.2.x of TA-ipconvert is compatible with:
 
-| Splunk Enterprise versions | 6.3+ |
+| Splunk Enterprise versions | 8.0+ |
 | --- | --- |
 | Platforms | Platform independent |
 | Vendor Products | Linux |
 | Lookup file changes | None |
 
 ##### Fixed issues
+
+Version 0.2.0 of TA-ipconvert fixes the following issues:
+
+- Python 3 compatibility for Splunk 8.0+
 
 Version 0.1.0 of TA-ipconvert fixes the following issues:
 
@@ -59,7 +63,7 @@ Please post questions at <https://answers.splunk.com>, however this app is provi
 
 To function properly, TA-ipconvert requires the following software:
 
-- Splunk Enterprise 6.3+
+- Splunk Enterprise 8.0+
 
 ### Installation
 
